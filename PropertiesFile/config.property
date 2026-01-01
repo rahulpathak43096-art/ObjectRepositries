@@ -1,0 +1,12 @@
+ChromeDriver = D:\\SeleniumCompleteProgramm\\ObjectRepositries\\ChromeBrowserJars\\chromedriver.exe
+FirefoxDriver = D:\\SeleniumCompleteProgramm\\ObjectRepositries\\EdgeDriverJars\\msedgedriver.exe
+EdgeDriver = D:\\SeleniumCompleteProgramm\\ObjectRepositries\\FireFoxDriverJars\\geckodriver.exe
+baseUrl = https://www.login.hiox.com/login?referrer=easycalculation.com
+
+Uname = log_email
+
+Psd = log_password
+
+SignIn = //input[@name='log_submit']
+
+ExcelPath = D:\\SeleniumCompleteProgramm\\ObjectRepositries\\xlsxTestData\\DataTest.xlsx
